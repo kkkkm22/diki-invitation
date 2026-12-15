@@ -106,7 +106,7 @@ function selectTime(t){chosenTime=t;rowPage()}
 function declineTime(){render(`
   <div class="eyebrow">Totally understood</div>
   <h2>Alright then, <span class="accent">another time.</span></h2>
-  <p>Hope we can watch something else together yaa!! No pressure at all. Take care and hope your busy days get a little lighter. ✨</p>
+  <p>Hope we can watch something else together yaa!! No pressure at all. Take care and hope your busy days get a little lighterr hehe</p>
   <div class="buttons"><button class="choice primary" onclick="cover()">Back to the beginning <span class="arrow">↺</span></button></div>`,4)}
 function rowPage(){render(`
   <div class="eyebrow">Almost booked in my imagination</div>
@@ -118,9 +118,9 @@ function rowPage(){render(`
   <button class="back" onclick="timePage()">← Change showtime</button>`,3)}
 function finish(){const v=document.getElementById('rowInput').value.trim();if(!v){document.getElementById('rowInput').focus();document.getElementById('rowInput').placeholder='Just a little hint? :)';return;}chosenRow=v;finalPage();confetti()}
 function finalPage(){render(`
-  <div class="eyebrow">Mission accepted · date pending</div>
+  <div class="eyebrow">Mission accepted</div>
   <h2>It's a <span class="accent">plan!</span></h2>
-  <div class="ticket"><div class="ticketTop"><span>Admit two · one movie night</span><span>✦ 001</span></div><div class="ticketTitle">AVENGERS: DOOMSDAY</div><div class="ticketMeta">FOR <b>Diki + me</b><br>WHEN <b>This Wednesday · ${chosenTime}</b><br>SEATS <b>${escapeHTML(chosenRow)}</b><br>SPONSOR <b>My treat ♡</b></div></div>
+  <div class="ticket"><div class="ticketTop"><span>Second meet · one movie night</span><span>✦ 001</span></div><div class="ticketTitle">AVENGERS: DOOMSDAY</div><div class="ticketMeta">FOR <b>Diki + me</b><br>WHEN <b>This Wednesday · ${chosenTime}</b><br>SEATS <b>${escapeHTML(chosenRow)}</b><br>SPONSOR <b>My treat ♡</b></div></div>
   <p>Alright, I'll send you the ticket later on.. and this one's on me yaa, I'll buy the ticket. No need to worry, aku beli pake uangku yaa. <br><br>And I hope by us watching this together will make you feel better, and I hope I get a chance to get to know you closer haha. 🤍</p>
   <div class="buttons"><button class="choice primary" onclick="copyPlan()">Copy our little plan <span class="arrow">↗</span></button></div>
   <p class="tiny" id="copyStatus">No pressure, just looking forward to a nice evening together.</p>`,4)}
